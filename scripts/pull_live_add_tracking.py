@@ -41,7 +41,7 @@ def main() -> None:
         shutil.rmtree(OUT)
     index, _ = get("/index.html")
     html = index.decode("utf-8")
-    if "G-ME2KNBQMQ9" in html:
+    if "G-E0Z9RCXYCN" in html:
         raise SystemExit("Live index.html already has tracking. Stopping so nothing gets doubled.")
 
     seen: set[str] = set()
